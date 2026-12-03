@@ -10,27 +10,45 @@ export const PhotoGallery: React.FC = () => {
 
   const photos: GalleryPhoto[] = [
     {
+      id: 1,
+      url: '/images/stills/still_1.jpeg',
+      title: 'Moments of Love 1',
+      category: 'moments'
+    },
+    {
+      id: 2,
+      url: '/images/stills/still_2.jpeg',
+      title: 'Moments of Love 2',
+      category: 'moments'
+    },
+    {
       id: 3,
-      url: '/images/trade.jpg',
-      title: 'Cherished Traditional Moments',
+      url: '/images/stills/still_3.jpeg',
+      title: 'Moments of Love 3',
       category: 'moments'
     },
     {
       id: 4,
-      url: '/images/back pose.jpg',
-      title: 'Walking Hand in Hand into Forever',
+      url: '/images/stills/still_4.JPG',
+      title: 'Moments of Love 4',
       category: 'moments'
     },
     {
       id: 5,
-      url: '/images/VDR.jpg',
-      title: 'VDR Moments',
+      url: '/images/stills/still_5.JPG',
+      title: 'Moments of Love 5',
       category: 'moments'
     },
     {
       id: 6,
-      url: '/images/images-photoroom.png',
-      title: 'Precious Moments',
+      url: '/images/stills/still_6.jpeg',
+      title: 'Moments of Love 6',
+      category: 'moments'
+    },
+    {
+      id: 7,
+      url: '/images/stills/still_7.JPG',
+      title: 'Moments of Love 7',
       category: 'moments'
     }
   ];
