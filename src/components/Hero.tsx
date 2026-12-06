@@ -67,7 +67,7 @@ export const Hero: React.FC<HeroProps> = () => {
                   textShadow: '0 1px 2px rgba(226, 149, 120, 0.25)'
                 }}
               >
-                శెట్టి వారి వివాహ ఆహ్వానము
+                గంగిశెట్టి వారి వివాహ ఆహ్వానము
               </h2>
             </div>
 
